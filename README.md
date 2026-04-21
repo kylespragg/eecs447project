@@ -33,13 +33,14 @@ This query is dynamic because it takes multiple user inputs—username, hashed p
 
 4. The Smart Cart Update/Insert (add_to_cart.php)
 
+
     Location: add_to_cart.php
 
     The Query: UPDATE ShoppingCart SET Quantity = ? WHERE CartID = ?
 
     Variables: $new_quantity, $row['CartID']
 
-5. The Cart Display JOIN (cart.php)
+6. The Cart Display JOIN (cart.php)
 
 This is one of the two required JOIN queries. It is dynamic because it only fetches items belonging to the specific user currently logged into the session.
 
